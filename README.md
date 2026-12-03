@@ -1,5 +1,5 @@
- #ISM2411 Lab 15 — Aggregate & Chart — Capstone Warm-up
+ISM2411 Lab 15 — Aggregate & Chart — Capstone Warm-up
 
- Mathias Volk
+Mathias Volk
 
- #python3 aggregate.py
+#python3 aggregate.py
